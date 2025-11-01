@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Quality Cargo 51 - Learn about our story, mission, and the team behind our out-of-this-world moving services.">
+    <title>About Us - Quality Cargo 51</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'space-dark': '#0B0D21',
+                        'space-blue': '#1a1d3f',
+                        'cosmic-purple': '#5B21B6',
+                        'cosmic-light': '#7C3AED',
+                        'alien-cyan': '#06B6D4',
+                        'alien-green': '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-space-dark text-gray-100">
+
+    <!-- Navigation -->
+    <nav class="bg-space-blue/80 backdrop-blur-sm fixed w-full z-50 border-b border-cosmic-purple/30">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="text-3xl">🛸</div>
+                    <h1 class="text-2xl font-bold text-alien-cyan">Quality Cargo 51</h1>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-white hover:text-alien-cyan transition">Home</a></li>
+                    <li><a href="services.html" class="text-white hover:text-alien-cyan transition">Services</a></li>
+                    <li><a href="about.html" class="text-alien-cyan font-semibold">About</a></li>
+                    <li><a href="contact.html" class="text-white hover:text-alien-cyan transition">Contact</a></li>
+                    <li><a href="quote.html" class="bg-alien-green text-white px-4 py-2 rounded-full hover:bg-alien-green/80 transition">Get Quote</a></li>
+                </ul>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <ul id="mobile-menu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+                <li><a href="index.html" class="block text-white hover:text-alien-cyan transition py-2">Home</a></li>
+                <li><a href="services.html" class="block text-white hover:text-alien-cyan transition py-2">Services</a></li>
+                <li><a href="about.html" class="block text-alien-cyan font-semibold py-2">About</a></li>
+                <li><a href="contact.html" class="block text-white hover:text-alien-cyan transition py-2">Contact</a></li>
+                <li><a href="quote.html" class="block bg-alien-green text-white px-4 py-2 rounded-full hover:bg-alien-green/80 transition text-center">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-12 px-4">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+
+        <div class="container mx-auto text-center relative z-10">
+            <h2 class="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-alien-cyan to-alien-green bg-clip-text text-transparent">
+                About Quality Cargo 51
+            </h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                Where Earth's best moving service meets cosmic efficiency
+            </p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-12 px-4">
+        <div class="container mx-auto max-w-4xl">
+            <div class="bg-gradient-to-br from-space-blue/50 to-cosmic-purple/20 p-8 md:p-12 rounded-2xl border border-cosmic-purple/30 mb-12">
+                <div class="text-center mb-8">
+                    <div class="text-7xl mb-4">🛸</div>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6 text-alien-cyan">Our Origin Story</h3>
+                </div>
+
+                <div class="prose prose-invert max-w-none text-gray-300 space-y-4">
+                    <p class="text-lg leading-relaxed">
+                        In 2024, Quality Cargo 51 was launched with a simple mission: to provide moving and delivery services that are truly out of this world. Our founder, inspired by stories of efficiency and precision from Area 51, decided to bring that same level of excellence to the moving industry.
+                    </p>
+
+                    <p class="text-lg leading-relaxed">
+                        Why "51"? It's a nod to the legendary site known for its mysteries and advanced operations. While we can't transport you to another galaxy (yet!), we can promise the same level of precision, security, and efficiency for your earthly moves.
+                    </p>
+
+                    <p class="text-lg leading-relaxed">
+                        What started as a single box truck has grown into a trusted moving service, but we've never lost sight of what makes us special: treating every customer's belongings like precious cargo and every move like a carefully planned mission.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="py-12 px-4 bg-space-blue/50">
+        <div class="container mx-auto max-w-5xl">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-12 text-alien-cyan">Our Mission & Values</h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Mission -->
+                <div class="bg-space-dark/50 p-8 rounded-xl border border-cosmic-purple/30">
+                    <div class="text-5xl mb-4">🎯</div>
+                    <h4 class="text-2xl font-bold mb-4 text-alien-green">Our Mission</h4>
+                    <p class="text-gray-300">
+                        To deliver moving and delivery services that exceed expectations through professionalism, care, and efficiency. We're committed to making every move smooth, stress-free, and dare we say - fun!
+                    </p>
+                </div>
+
+                <!-- Vision -->
+                <div class="bg-space-dark/50 p-8 rounded-xl border border-cosmic-purple/30">
+                    <div class="text-5xl mb-4">🔭</div>
+                    <h4 class="text-2xl font-bold mb-4 text-alien-green">Our Vision</h4>
+                    <p class="text-gray-300">
+                        To be the most trusted and beloved moving company in the area, known for our reliability, personality, and service that's truly out of this world.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Core Values -->
+            <div class="mt-12">
+                <h4 class="text-2xl font-bold text-center mb-8 text-white">Our Core Values</h4>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-space-dark/50 p-6 rounded-xl border border-cosmic-purple/30 text-center">
+                        <div class="text-4xl mb-3">💪</div>
+                        <h5 class="text-xl font-bold mb-2 text-white">Reliability</h5>
+                        <p class="text-gray-400 text-sm">We show up on time and get the job done right, every single time.</p>
+                    </div>
+
+                    <div class="bg-space-dark/50 p-6 rounded-xl border border-cosmic-purple/30 text-center">
+                        <div class="text-4xl mb-3">🤝</div>
+                        <h5 class="text-xl font-bold mb-2 text-white">Integrity</h5>
+                        <p class="text-gray-400 text-sm">Honest pricing, transparent communication, and doing what's right.</p>
+                    </div>
+
+                    <div class="bg-space-dark/50 p-6 rounded-xl border border-cosmic-purple/30 text-center">
+                        <div class="text-4xl mb-3">❤️</div>
+                        <h5 class="text-xl font-bold mb-2 text-white">Care</h5>
+                        <p class="text-gray-400 text-sm">Your belongings are precious. We treat them that way.</p>
+                    </div>
+
+                    <div class="bg-space-dark/50 p-6 rounded-xl border border-cosmic-purple/30 text-center">
+                        <div class="text-4xl mb-3">⚡</div>
+                        <h5 class="text-xl font-bold mb-2 text-white">Efficiency</h5>
+                        <p class="text-gray-400 text-sm">Fast, organized, and streamlined - we respect your time.</p>
+                    </div>
+
+                    <div class="bg-space-dark/50 p-6 rounded-xl border border-cosmic-purple/30 text-center">
+                        <div class="text-4xl mb-3">😊</div>
+                        <h5 class="text-xl font-bold mb-2 text-white">Personality</h5>
+                        <p class="text-gray-400 text-sm">Professional doesn't mean boring. We make moving enjoyable!</p>
+                    </div>
+
+                    <div class="bg-space-dark/50 p-6 rounded-xl border border-cosmic-purple/30 text-center">
+                        <div class="text-4xl mb-3">🌟</div>
+                        <h5 class="text-xl font-bold mb-2 text-white">Excellence</h5>
+                        <p class="text-gray-400 text-sm">We're not satisfied with "good enough" - we aim for stellar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-12 text-alien-cyan">Why Choose Quality Cargo 51?</h3>
+
+            <div class="space-y-6">
+                <div class="flex items-start space-x-4 bg-space-blue/30 p-6 rounded-xl border border-cosmic-purple/20">
+                    <div class="text-3xl flex-shrink-0">🛡️</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Fully Licensed & Insured</h4>
+                        <p class="text-gray-300">Your peace of mind is our priority. We're fully licensed, insured, and compliant with all regulations.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 bg-space-blue/30 p-6 rounded-xl border border-cosmic-purple/20">
+                    <div class="text-3xl flex-shrink-0">👨‍🚀</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Experienced Team</h4>
+                        <p class="text-gray-300">Our crew is trained, professional, and passionate about delivering excellent service. We're not just movers - we're moving specialists.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 bg-space-blue/30 p-6 rounded-xl border border-cosmic-purple/20">
+                    <div class="text-3xl flex-shrink-0">🚚</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Modern Equipment</h4>
+                        <p class="text-gray-300">Well-maintained trucks, professional moving equipment, and quality packing materials ensure your items are safe.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 bg-space-blue/30 p-6 rounded-xl border border-cosmic-purple/20">
+                    <div class="text-3xl flex-shrink-0">💰</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Transparent Pricing</h4>
+                        <p class="text-gray-300">No hidden fees or surprise charges. You'll receive a clear quote upfront, and that's what you'll pay.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4 bg-space-blue/30 p-6 rounded-xl border border-cosmic-purple/20">
+                    <div class="text-3xl flex-shrink-0">⭐</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">5-Star Reviews</h4>
+                        <p class="text-gray-300">Our customers love us! Check out our reviews to see why people choose Quality Cargo 51 for their moving needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 px-4 bg-space-blue/50">
+        <div class="container mx-auto max-w-5xl">
+            <h3 class="text-3xl md:text-4xl font-bold text-center mb-4 text-alien-cyan">Meet Our Crew</h3>
+            <p class="text-center text-gray-400 mb-12">The friendly faces behind your move</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="bg-space-dark/50 rounded-xl border border-cosmic-purple/30 overflow-hidden">
+                    <div class="bg-gradient-to-br from-cosmic-purple to-alien-cyan h-48 flex items-center justify-center text-8xl">
+                        👨‍🚀
+                    </div>
+                    <div class="p-6 text-center">
+                        <h4 class="text-xl font-bold mb-1 text-white">Captain Mike</h4>
+                        <p class="text-alien-cyan mb-3">Lead Mover</p>
+                        <p class="text-gray-400 text-sm">10+ years experience. Known for efficiency and attention to detail.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bg-space-dark/50 rounded-xl border border-cosmic-purple/30 overflow-hidden">
+                    <div class="bg-gradient-to-br from-alien-green to-alien-cyan h-48 flex items-center justify-center text-8xl">
+                        👩‍🚀
+                    </div>
+                    <div class="p-6 text-center">
+                        <h4 class="text-xl font-bold mb-1 text-white">Commander Sarah</h4>
+                        <p class="text-alien-cyan mb-3">Operations Manager</p>
+                        <p class="text-gray-400 text-sm">Coordinates every move with military precision and a smile.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="bg-space-dark/50 rounded-xl border border-cosmic-purple/30 overflow-hidden">
+                    <div class="bg-gradient-to-br from-cosmic-light to-alien-green h-48 flex items-center justify-center text-8xl">
+                        👨‍🔧
+                    </div>
+                    <div class="p-6 text-center">
+                        <h4 class="text-xl font-bold mb-1 text-white">Tech Dave</h4>
+                        <p class="text-alien-cyan mb-3">Logistics Specialist</p>
+                        <p class="text-gray-400 text-sm">Handles complex moves and specialty items with expertise.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-gray-300 mb-6">And many more dedicated team members ready to help with your move!</p>
+                <a href="contact.html" class="inline-block bg-alien-green text-white px-8 py-3 rounded-full font-semibold hover:bg-alien-green/80 transition">
+                    Meet the Team →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto text-center">
+            <div class="max-w-3xl mx-auto bg-gradient-to-r from-cosmic-purple/30 to-alien-cyan/30 p-12 rounded-2xl border border-cosmic-purple/50">
+                <h3 class="text-4xl font-bold mb-6">Ready to Experience the Difference?</h3>
+                <p class="text-xl mb-8 text-gray-300">
+                    Join hundreds of satisfied customers who've trusted Quality Cargo 51 with their moves!
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="quote.html" class="bg-alien-green text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-alien-green/80 transition transform hover:scale-105">
+                        Get Free Quote 🚀
+                    </a>
+                    <a href="contact.html" class="bg-white text-space-dark px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-200 transition transform hover:scale-105">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-space-blue/80 border-t border-cosmic-purple/30 py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="text-3xl">🛸</div>
+                        <h4 class="text-xl font-bold text-alien-cyan">Quality Cargo 51</h4>
+                    </div>
+                    <p class="text-gray-400">
+                        Professional moving and delivery services with an out-of-this-world touch.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-alien-cyan transition">Home</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-alien-cyan transition">Services</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-alien-cyan transition">About</a></li>
+                        <li><a href="quote.html" class="text-gray-400 hover:text-alien-cyan transition">Get Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Residential Moving</li>
+                        <li>Commercial Moving</li>
+                        <li>Local Delivery</li>
+                        <li>Packing Services</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 (555) 051-0051</li>
+                        <li>✉️ hello@qualitycargo51.com</li>
+                        <li>📍 Serving Your Area</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-cosmic-purple/30 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Quality Cargo 51. All rights reserved. | Service that's out of this world! 🌟</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

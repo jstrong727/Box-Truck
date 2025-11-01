@@ -1,0 +1,432 @@
+/* Quality Cargo 51 - Custom Styles */
+
+/* Animated Starfield Background */
+.stars,
+.stars2,
+.stars3 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.stars {
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='2' height='2'%3E%3Ccircle cx='1' cy='1' r='1' fill='%23fff' opacity='0.3'/%3E%3C/svg%3E") repeat;
+    animation: animateStars 50s linear infinite;
+}
+
+.stars2 {
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='3' height='3'%3E%3Ccircle cx='1.5' cy='1.5' r='1' fill='%2306B6D4' opacity='0.4'/%3E%3C/svg%3E") repeat;
+    animation: animateStars 100s linear infinite;
+}
+
+.stars3 {
+    background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Ccircle cx='2' cy='2' r='1.5' fill='%237C3AED' opacity='0.3'/%3E%3C/svg%3E") repeat;
+    animation: animateStars 150s linear infinite;
+}
+
+@keyframes animateStars {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-2000px);
+    }
+}
+
+/* UFO Float Animation */
+.ufo-float {
+    animation: ufoFloat 3s ease-in-out infinite;
+}
+
+@keyframes ufoFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-20px) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-10px) rotate(0deg);
+    }
+    75% {
+        transform: translateY(-20px) rotate(5deg);
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0B0D21;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #5B21B6;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #7C3AED;
+}
+
+/* Form Focus Glow */
+input:focus,
+textarea:focus,
+select:focus {
+    box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.1);
+}
+
+/* Button Hover Effects */
+button,
+a {
+    transition: all 0.3s ease;
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(to right, #06B6D4, #7C3AED, #10B981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Card Hover Effects */
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(91, 33, 182, 0.3);
+}
+
+/* Loading Animation (for forms) */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #10B981;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Mobile Navigation */
+#mobile-menu {
+    transition: max-height 0.3s ease;
+}
+
+/* FAQ Animations */
+.faq-answer {
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+}
+
+.faq-answer.active {
+    max-height: 500px;
+    opacity: 1;
+}
+
+/* Pulse Animation for CTAs */
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+.pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Glow Effect */
+.glow {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
+}
+
+/* Backdrop Blur Support */
+@supports (backdrop-filter: blur(10px)) {
+    .backdrop-blur-sm {
+        backdrop-filter: blur(10px);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .stars,
+    .stars2,
+    .stars3,
+    nav,
+    footer {
+        display: none;
+    }
+}
+
+/* Accessibility - Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Success Message Styles */
+.success-message {
+    display: none;
+    padding: 1rem;
+    background: linear-gradient(to right, rgba(16, 185, 129, 0.2), rgba(6, 182, 212, 0.2));
+    border: 2px solid #10B981;
+    border-radius: 0.5rem;
+    color: #10B981;
+    font-weight: bold;
+    margin-top: 1rem;
+    animation: slideIn 0.5s ease;
+}
+
+.success-message.show {
+    display: block;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Error Message Styles */
+.error-message {
+    display: none;
+    padding: 1rem;
+    background: rgba(239, 68, 68, 0.2);
+    border: 2px solid #EF4444;
+    border-radius: 0.5rem;
+    color: #EF4444;
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.error-message.show {
+    display: block;
+}
+
+/* Testimonial Cards */
+.testimonial-card {
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: scale(1.05);
+}
+
+/* Service Cards Grid */
+.service-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+/* Image Placeholder Styles */
+.image-placeholder {
+    background: linear-gradient(135deg, #1a1d3f 0%, #5B21B6 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 3rem;
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Focus Visible for Keyboard Navigation */
+*:focus-visible {
+    outline: 2px solid #06B6D4;
+    outline-offset: 2px;
+}
+
+/* Skip to Content Link (Accessibility) */
+.skip-to-content {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #10B981;
+    color: white;
+    padding: 8px;
+    text-decoration: none;
+    z-index: 100;
+}
+
+.skip-to-content:focus {
+    top: 0;
+}
+
+/* Custom Checkbox Styles */
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+input[type="checkbox"]:checked {
+    background-color: #06B6D4;
+    border-color: #06B6D4;
+}
+
+/* Date Input Styles */
+input[type="date"] {
+    color-scheme: dark;
+}
+
+/* Floating Label Effect (Optional Enhancement) */
+.form-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+/* Hero Section Gradient Overlay */
+.hero-gradient {
+    background: radial-gradient(ellipse at center, rgba(91, 33, 182, 0.3) 0%, transparent 70%);
+}
+
+/* Team Member Card Hover */
+.team-member {
+    transition: all 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(6, 182, 212, 0.3);
+}
+
+/* Timeline Styles (for About page) */
+.timeline-item {
+    position: relative;
+    padding-left: 2rem;
+    border-left: 2px solid #5B21B6;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #06B6D4;
+}
+
+/* Quote Form Progress Indicator */
+.form-progress {
+    height: 4px;
+    background: #1a1d3f;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.form-progress-bar {
+    height: 100%;
+    background: linear-gradient(to right, #10B981, #06B6D4);
+    transition: width 0.3s ease;
+}
+
+/* Mobile Menu Overlay */
+@media (max-width: 768px) {
+    #mobile-menu.active {
+        display: block;
+    }
+}
+
+/* Pricing Table Styles (if needed) */
+.pricing-card {
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+    border-color: #06B6D4;
+    transform: scale(1.05);
+}
+
+/* Footer Wave Effect (Optional) */
+footer::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: inherit;
+    clip-path: polygon(0 50%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Loading State for Buttons */
+button.loading {
+    position: relative;
+    color: transparent;
+}
+
+button.loading::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-left: -10px;
+    margin-top: -10px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+}
+
+/* Utility Classes */
+.text-shadow {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.box-glow {
+    box-shadow: 0 0 30px rgba(91, 33, 182, 0.5);
+}
+
+.border-glow {
+    border: 1px solid rgba(6, 182, 212, 0.5);
+    box-shadow: 0 0 10px rgba(6, 182, 212, 0.3);
+}

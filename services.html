@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quality Cargo 51 services - Residential moving, commercial moving, delivery, and packing services. Professional movers you can trust.">
+    <title>Our Services - Quality Cargo 51</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'space-dark': '#0B0D21',
+                        'space-blue': '#1a1d3f',
+                        'cosmic-purple': '#5B21B6',
+                        'cosmic-light': '#7C3AED',
+                        'alien-cyan': '#06B6D4',
+                        'alien-green': '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-space-dark text-gray-100">
+
+    <!-- Navigation -->
+    <nav class="bg-space-blue/80 backdrop-blur-sm fixed w-full z-50 border-b border-cosmic-purple/30">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="text-3xl">🛸</div>
+                    <h1 class="text-2xl font-bold text-alien-cyan">Quality Cargo 51</h1>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-white hover:text-alien-cyan transition">Home</a></li>
+                    <li><a href="services.html" class="text-alien-cyan font-semibold">Services</a></li>
+                    <li><a href="about.html" class="text-white hover:text-alien-cyan transition">About</a></li>
+                    <li><a href="contact.html" class="text-white hover:text-alien-cyan transition">Contact</a></li>
+                    <li><a href="quote.html" class="bg-alien-green text-white px-4 py-2 rounded-full hover:bg-alien-green/80 transition">Get Quote</a></li>
+                </ul>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <ul id="mobile-menu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+                <li><a href="index.html" class="block text-white hover:text-alien-cyan transition py-2">Home</a></li>
+                <li><a href="services.html" class="block text-alien-cyan font-semibold py-2">Services</a></li>
+                <li><a href="about.html" class="block text-white hover:text-alien-cyan transition py-2">About</a></li>
+                <li><a href="contact.html" class="block text-white hover:text-alien-cyan transition py-2">Contact</a></li>
+                <li><a href="quote.html" class="block bg-alien-green text-white px-4 py-2 rounded-full hover:bg-alien-green/80 transition text-center">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-12 px-4">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+
+        <div class="container mx-auto text-center relative z-10">
+            <h2 class="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-alien-cyan to-alien-green bg-clip-text text-transparent">
+                Our Services
+            </h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                From residential moves to commercial relocations, we've got you covered with professional service that's out of this world.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Detail -->
+    <section class="py-12 px-4">
+        <div class="container mx-auto max-w-6xl">
+
+            <!-- Residential Moving -->
+            <div class="mb-16 bg-gradient-to-br from-space-blue/50 to-cosmic-purple/20 p-8 md:p-12 rounded-2xl border border-cosmic-purple/30">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <div class="text-8xl md:text-9xl">🏠</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4 text-alien-cyan">Residential Moving</h3>
+                        <p class="text-gray-300 mb-6 text-lg">
+                            Moving to a new home? Let our experienced team handle the heavy lifting. We treat your belongings like they're precious cargo from another galaxy.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Full-service packing and unpacking available</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Careful handling of furniture and fragile items</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Local and long-distance moves</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Apartments, houses, condos - we do it all</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Same-day and scheduled moving options</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6">
+                            <a href="quote.html" class="inline-block bg-alien-green text-white px-6 py-3 rounded-full font-semibold hover:bg-alien-green/80 transition">
+                                Get Moving Quote →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Commercial Moving -->
+            <div class="mb-16 bg-gradient-to-br from-space-blue/50 to-cosmic-purple/20 p-8 md:p-12 rounded-2xl border border-cosmic-purple/30">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+                    <div class="text-8xl md:text-9xl">🏢</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4 text-alien-cyan">Commercial Moving</h3>
+                        <p class="text-gray-300 mb-6 text-lg">
+                            Relocating your business? We understand time is money. Our efficient commercial moving service minimizes downtime and gets you operational fast.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Office furniture and equipment transport</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>IT equipment handling with care</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>After-hours and weekend moves available</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Minimal disruption to your operations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Project management for large relocations</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6">
+                            <a href="quote.html" class="inline-block bg-alien-green text-white px-6 py-3 rounded-full font-semibold hover:bg-alien-green/80 transition">
+                                Get Business Quote →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Delivery Services -->
+            <div class="mb-16 bg-gradient-to-br from-space-blue/50 to-cosmic-purple/20 p-8 md:p-12 rounded-2xl border border-cosmic-purple/30">
+                <div class="flex flex-col md:flex-row items-center gap-8">
+                    <div class="text-8xl md:text-9xl">📦</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4 text-alien-cyan">Delivery Services</h3>
+                        <p class="text-gray-300 mb-6 text-lg">
+                            Need something delivered? From furniture to large items, our box truck delivery service is fast, reliable, and professional.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Same-day local delivery available</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Furniture and appliance delivery</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Store pickup and delivery service</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Multiple-stop delivery routes</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Real-time delivery updates</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6">
+                            <a href="quote.html" class="inline-block bg-alien-green text-white px-6 py-3 rounded-full font-semibold hover:bg-alien-green/80 transition">
+                                Get Delivery Quote →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Packing Services -->
+            <div class="mb-16 bg-gradient-to-br from-space-blue/50 to-cosmic-purple/20 p-8 md:p-12 rounded-2xl border border-cosmic-purple/30">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-8">
+                    <div class="text-8xl md:text-9xl">🎁</div>
+                    <div class="flex-1">
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4 text-alien-cyan">Professional Packing</h3>
+                        <p class="text-gray-300 mb-6 text-lg">
+                            Don't have time to pack? Our professional packing service ensures your items are safely prepared for transport with expert care.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Full or partial packing services</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Quality packing materials provided</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Specialty packing for fragile items</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Unpacking services at destination</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-alien-green text-xl mr-3">✓</span>
+                                <span>Labeling and organization</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6">
+                            <a href="quote.html" class="inline-block bg-alien-green text-white px-6 py-3 rounded-full font-semibold hover:bg-alien-green/80 transition">
+                                Get Packing Quote →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Additional Features -->
+    <section class="py-16 px-4 bg-space-blue/50">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-3xl font-bold text-center mb-12 text-alien-cyan">Every Service Includes</h3>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="flex items-start space-x-4">
+                    <div class="text-3xl">🛡️</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Fully Insured</h4>
+                        <p class="text-gray-400">Your items are protected throughout the entire process</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="text-3xl">⚡</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Fast & Efficient</h4>
+                        <p class="text-gray-400">We respect your time and work quickly without sacrificing quality</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="text-3xl">💪</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Professional Team</h4>
+                        <p class="text-gray-400">Trained, experienced movers who take pride in their work</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="text-3xl">💰</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Transparent Pricing</h4>
+                        <p class="text-gray-400">No hidden fees - you'll know the cost upfront</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="text-3xl">📞</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">24/7 Support</h4>
+                        <p class="text-gray-400">Questions? We're here to help anytime</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="text-3xl">🚚</div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-2 text-white">Modern Equipment</h4>
+                        <p class="text-gray-400">Well-maintained trucks and professional moving tools</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto text-center">
+            <div class="max-w-3xl mx-auto bg-gradient-to-r from-cosmic-purple/30 to-alien-cyan/30 p-12 rounded-2xl border border-cosmic-purple/50">
+                <h3 class="text-4xl font-bold mb-6">Ready to Get Started?</h3>
+                <p class="text-xl mb-8 text-gray-300">
+                    Get a free, no-obligation quote for any of our services. We're ready to make your move easy!
+                </p>
+                <a href="quote.html" class="inline-block bg-alien-green text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-alien-green/80 transition transform hover:scale-105">
+                    Request Free Quote 🚀
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-space-blue/80 border-t border-cosmic-purple/30 py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="text-3xl">🛸</div>
+                        <h4 class="text-xl font-bold text-alien-cyan">Quality Cargo 51</h4>
+                    </div>
+                    <p class="text-gray-400">
+                        Professional moving and delivery services with an out-of-this-world touch.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-alien-cyan transition">Home</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-alien-cyan transition">Services</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-alien-cyan transition">About</a></li>
+                        <li><a href="quote.html" class="text-gray-400 hover:text-alien-cyan transition">Get Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Residential Moving</li>
+                        <li>Commercial Moving</li>
+                        <li>Local Delivery</li>
+                        <li>Packing Services</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 (555) 051-0051</li>
+                        <li>✉️ hello@qualitycargo51.com</li>
+                        <li>📍 Serving Your Area</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-cosmic-purple/30 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Quality Cargo 51. All rights reserved. | Service that's out of this world! 🌟</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

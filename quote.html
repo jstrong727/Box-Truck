@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get a free moving quote from Quality Cargo 51. Fast, reliable, and out of this world service for all your moving needs.">
+    <title>Get a Free Quote - Quality Cargo 51</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'space-dark': '#0B0D21',
+                        'space-blue': '#1a1d3f',
+                        'cosmic-purple': '#5B21B6',
+                        'cosmic-light': '#7C3AED',
+                        'alien-cyan': '#06B6D4',
+                        'alien-green': '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-space-dark text-gray-100">
+
+    <!-- Navigation -->
+    <nav class="bg-space-blue/80 backdrop-blur-sm fixed w-full z-50 border-b border-cosmic-purple/30">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="text-3xl">🛸</div>
+                    <h1 class="text-2xl font-bold text-alien-cyan">Quality Cargo 51</h1>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="index.html" class="text-white hover:text-alien-cyan transition">Home</a></li>
+                    <li><a href="services.html" class="text-white hover:text-alien-cyan transition">Services</a></li>
+                    <li><a href="about.html" class="text-white hover:text-alien-cyan transition">About</a></li>
+                    <li><a href="contact.html" class="text-white hover:text-alien-cyan transition">Contact</a></li>
+                    <li><a href="quote.html" class="bg-alien-green text-white px-4 py-2 rounded-full">Get Quote</a></li>
+                </ul>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <ul id="mobile-menu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+                <li><a href="index.html" class="block text-white hover:text-alien-cyan transition py-2">Home</a></li>
+                <li><a href="services.html" class="block text-white hover:text-alien-cyan transition py-2">Services</a></li>
+                <li><a href="about.html" class="block text-white hover:text-alien-cyan transition py-2">About</a></li>
+                <li><a href="contact.html" class="block text-white hover:text-alien-cyan transition py-2">Contact</a></li>
+                <li><a href="quote.html" class="block bg-alien-green text-white px-4 py-2 rounded-full text-center">Get Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-12 px-4">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+
+        <div class="container mx-auto text-center relative z-10">
+            <div class="text-7xl mb-4">🚀</div>
+            <h2 class="text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-alien-cyan to-alien-green bg-clip-text text-transparent">
+                Get Your Free Quote
+            </h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+                Fast, transparent pricing for your moving and delivery needs. No hidden fees, just honest service!
+            </p>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-12 px-4 bg-space-blue/50">
+        <div class="container mx-auto max-w-5xl">
+            <div class="grid md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="text-4xl mb-2">⚡</div>
+                    <h3 class="font-bold text-white mb-1">Fast Response</h3>
+                    <p class="text-sm text-gray-400">Quote within 24 hours</p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-2">💰</div>
+                    <h3 class="font-bold text-white mb-1">No Hidden Fees</h3>
+                    <p class="text-sm text-gray-400">Transparent pricing</p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-2">📋</div>
+                    <h3 class="font-bold text-white mb-1">Detailed Estimate</h3>
+                    <p class="text-sm text-gray-400">Complete breakdown</p>
+                </div>
+                <div>
+                    <div class="text-4xl mb-2">🎯</div>
+                    <h3 class="font-bold text-white mb-1">No Obligation</h3>
+                    <p class="text-sm text-gray-400">Completely free</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Form -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-3xl">
+            <div class="bg-gradient-to-br from-space-blue/50 to-cosmic-purple/20 p-8 md:p-12 rounded-2xl border border-cosmic-purple/30">
+
+                <form name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-6">
+                    <!-- Hidden fields for Netlify -->
+                    <input type="hidden" name="form-name" value="quote" />
+                    <p class="hidden">
+                        <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                    </p>
+
+                    <!-- Contact Information -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-alien-cyan flex items-center">
+                            <span class="mr-2">👤</span> Your Information
+                        </h3>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="firstName" class="block text-gray-300 mb-2 font-semibold">First Name *</label>
+                                <input
+                                    type="text"
+                                    id="firstName"
+                                    name="firstName"
+                                    required
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    placeholder="John"
+                                />
+                            </div>
+
+                            <div>
+                                <label for="lastName" class="block text-gray-300 mb-2 font-semibold">Last Name *</label>
+                                <input
+                                    type="text"
+                                    id="lastName"
+                                    name="lastName"
+                                    required
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    placeholder="Smith"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-4 mt-4">
+                            <div>
+                                <label for="email" class="block text-gray-300 mb-2 font-semibold">Email *</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    required
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    placeholder="john@example.com"
+                                />
+                            </div>
+
+                            <div>
+                                <label for="phone" class="block text-gray-300 mb-2 font-semibold">Phone Number *</label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    required
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    placeholder="(555) 123-4567"
+                                />
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service Type -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-alien-cyan flex items-center">
+                            <span class="mr-2">📦</span> Service Type
+                        </h3>
+
+                        <label for="serviceType" class="block text-gray-300 mb-2 font-semibold">What service do you need? *</label>
+                        <select
+                            id="serviceType"
+                            name="serviceType"
+                            required
+                            class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                        >
+                            <option value="">Select a service...</option>
+                            <option value="residential">Residential Moving</option>
+                            <option value="commercial">Commercial Moving</option>
+                            <option value="delivery">Delivery Service</option>
+                            <option value="packing">Packing Services</option>
+                            <option value="other">Other / Not Sure</option>
+                        </select>
+                    </div>
+
+                    <!-- Move Details -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-alien-cyan flex items-center">
+                            <span class="mr-2">📍</span> Move Details
+                        </h3>
+
+                        <div class="space-y-4">
+                            <div>
+                                <label for="fromAddress" class="block text-gray-300 mb-2 font-semibold">Pick-up Address *</label>
+                                <input
+                                    type="text"
+                                    id="fromAddress"
+                                    name="fromAddress"
+                                    required
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    placeholder="123 Main St, City, State ZIP"
+                                />
+                            </div>
+
+                            <div>
+                                <label for="toAddress" class="block text-gray-300 mb-2 font-semibold">Drop-off Address *</label>
+                                <input
+                                    type="text"
+                                    id="toAddress"
+                                    name="toAddress"
+                                    required
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    placeholder="456 Oak Ave, City, State ZIP"
+                                />
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="moveDate" class="block text-gray-300 mb-2 font-semibold">Preferred Date *</label>
+                                    <input
+                                        type="date"
+                                        id="moveDate"
+                                        name="moveDate"
+                                        required
+                                        class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    />
+                                </div>
+
+                                <div>
+                                    <label for="moveTime" class="block text-gray-300 mb-2 font-semibold">Preferred Time</label>
+                                    <select
+                                        id="moveTime"
+                                        name="moveTime"
+                                        class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                    >
+                                        <option value="">Select time...</option>
+                                        <option value="morning">Morning (8am-12pm)</option>
+                                        <option value="afternoon">Afternoon (12pm-5pm)</option>
+                                        <option value="evening">Evening (5pm-9pm)</option>
+                                        <option value="flexible">Flexible</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property Details -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-alien-cyan flex items-center">
+                            <span class="mr-2">🏠</span> Property Information
+                        </h3>
+
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="homeSize" class="block text-gray-300 mb-2 font-semibold">Home/Space Size</label>
+                                <select
+                                    id="homeSize"
+                                    name="homeSize"
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                >
+                                    <option value="">Select size...</option>
+                                    <option value="studio">Studio/1BR</option>
+                                    <option value="2br">2 Bedroom</option>
+                                    <option value="3br">3 Bedroom</option>
+                                    <option value="4br">4+ Bedroom</option>
+                                    <option value="office">Small Office</option>
+                                    <option value="large-office">Large Office</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="floors" class="block text-gray-300 mb-2 font-semibold">Number of Floors</label>
+                                <select
+                                    id="floors"
+                                    name="floors"
+                                    class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition"
+                                >
+                                    <option value="ground">Ground Floor</option>
+                                    <option value="1">1st Floor</option>
+                                    <option value="2">2nd Floor</option>
+                                    <option value="3">3rd Floor</option>
+                                    <option value="4plus">4+ Floors</option>
+                                    <option value="elevator">Elevator Access</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Services -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4 text-alien-cyan flex items-center">
+                            <span class="mr-2">⭐</span> Additional Services
+                        </h3>
+
+                        <div class="space-y-3">
+                            <label class="flex items-center space-x-3 cursor-pointer">
+                                <input type="checkbox" name="packing" value="yes" class="w-5 h-5 rounded border-cosmic-purple/30 bg-space-blue/50 text-alien-cyan focus:ring-alien-cyan" />
+                                <span class="text-gray-300">I need packing services</span>
+                            </label>
+
+                            <label class="flex items-center space-x-3 cursor-pointer">
+                                <input type="checkbox" name="unpacking" value="yes" class="w-5 h-5 rounded border-cosmic-purple/30 bg-space-blue/50 text-alien-cyan focus:ring-alien-cyan" />
+                                <span class="text-gray-300">I need unpacking services</span>
+                            </label>
+
+                            <label class="flex items-center space-x-3 cursor-pointer">
+                                <input type="checkbox" name="heavyItems" value="yes" class="w-5 h-5 rounded border-cosmic-purple/30 bg-space-blue/50 text-alien-cyan focus:ring-alien-cyan" />
+                                <span class="text-gray-300">I have heavy/specialty items (piano, safe, etc.)</span>
+                            </label>
+
+                            <label class="flex items-center space-x-3 cursor-pointer">
+                                <input type="checkbox" name="storage" value="yes" class="w-5 h-5 rounded border-cosmic-purple/30 bg-space-blue/50 text-alien-cyan focus:ring-alien-cyan" />
+                                <span class="text-gray-300">I need temporary storage</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Additional Details -->
+                    <div>
+                        <label for="additionalInfo" class="block text-gray-300 mb-2 font-semibold">Additional Information</label>
+                        <textarea
+                            id="additionalInfo"
+                            name="additionalInfo"
+                            rows="4"
+                            class="w-full bg-space-blue/50 border border-cosmic-purple/30 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-alien-cyan transition resize-none"
+                            placeholder="Tell us anything else we should know about your move (special items, access issues, parking, etc.)"
+                        ></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button
+                        type="submit"
+                        class="w-full bg-gradient-to-r from-alien-green to-alien-cyan text-white px-6 py-4 rounded-lg font-bold text-xl hover:from-alien-green/80 hover:to-alien-cyan/80 transition transform hover:scale-105"
+                    >
+                        Get My Free Quote 🚀
+                    </button>
+
+                    <p class="text-sm text-gray-400 text-center">
+                        We'll review your information and get back to you within 24 hours with a detailed quote. No spam, no pressure - just honest pricing!
+                    </p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- What Happens Next -->
+    <section class="py-16 px-4 bg-space-blue/50">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-3xl font-bold text-center mb-12 text-alien-cyan">What Happens Next?</h3>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-alien-green w-16 h-16 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                        1
+                    </div>
+                    <h4 class="text-xl font-bold mb-2 text-white">We Review</h4>
+                    <p class="text-gray-400">Our team reviews your quote request and assesses your moving needs</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-alien-cyan w-16 h-16 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                        2
+                    </div>
+                    <h4 class="text-xl font-bold mb-2 text-white">You Receive Quote</h4>
+                    <p class="text-gray-400">Within 24 hours, you'll receive a detailed, transparent quote via email or phone</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-cosmic-purple w-16 h-16 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                        3
+                    </div>
+                    <h4 class="text-xl font-bold mb-2 text-white">Book Your Move</h4>
+                    <p class="text-gray-400">Happy with the quote? Schedule your move and we'll take care of the rest!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Alternative -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-3xl text-center">
+            <h3 class="text-2xl font-bold mb-4 text-white">Prefer to Talk to Someone?</h3>
+            <p class="text-gray-300 mb-6">
+                We get it - sometimes it's easier to just have a conversation. Give us a call!
+            </p>
+            <a href="tel:5550510051" class="inline-block bg-alien-green text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-alien-green/80 transition">
+                📞 Call (555) 051-0051
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-space-blue/80 border-t border-cosmic-purple/30 py-12 px-4">
+        <div class="container mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="text-3xl">🛸</div>
+                        <h4 class="text-xl font-bold text-alien-cyan">Quality Cargo 51</h4>
+                    </div>
+                    <p class="text-gray-400">
+                        Professional moving and delivery services with an out-of-this-world touch.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-alien-cyan transition">Home</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-alien-cyan transition">Services</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-alien-cyan transition">About</a></li>
+                        <li><a href="quote.html" class="text-gray-400 hover:text-alien-cyan transition">Get Quote</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Services</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Residential Moving</li>
+                        <li>Commercial Moving</li>
+                        <li>Local Delivery</li>
+                        <li>Packing Services</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="text-lg font-bold mb-4 text-white">Contact</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📞 (555) 051-0051</li>
+                        <li>✉️ hello@qualitycargo51.com</li>
+                        <li>📍 Serving Your Area</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-cosmic-purple/30 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Quality Cargo 51. All rights reserved. | Service that's out of this world! 🌟</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
